@@ -13,24 +13,35 @@
     box-sizing:border-box;
 }
 
-html,body{
+html,
+body{
     width:100%;
     height:100%;
     overflow:hidden;
-    background:#fff;
+    background:transparent;
+    display:flex;
+    align-items:center;
+    justify-content:center;
 }
 
 a{
-    display:block;
+    display:flex;
+    align-items:center;
+    justify-content:center;
     width:100%;
     height:100%;
+    text-decoration:none;
 }
 
 img{
-    width:100%;
-    height:100%;
-    object-fit:contain;
     display:block;
+    width:100%;
+    height:auto;
+    max-width:100%;
+    max-height:100%;
+    object-fit:contain;
+    border:0;
+    cursor:pointer;
 }
 </style>
 
@@ -39,7 +50,9 @@ img{
 <body>
 
 <a href="https://copabk.sistemasvn.com.br/tourdone" target="_top">
-    <img src="https://i.ibb.co/MkXBDGZp/aviso.webp" alt="Copa BK">
+    <img
+        src="https://i.ibb.co/MkXBDGZp/aviso.webp"
+        alt="Copa BK - Clique para participar">
 </a>
 
 </body>
